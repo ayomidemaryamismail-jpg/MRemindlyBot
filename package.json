@@ -1,0 +1,22 @@
+{
+  "name": "mremindlybot",
+  "version": "1.0.0",
+  "description": "A Telegram reminder bot (Skeddy-style) built with Telegraf, Postgres, and node-cron.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "migrate": "node src/db/migrate.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chrono-node": "^2.7.7",
+    "cron-parser": "^4.9.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.12.0",
+    "telegraf": "^4.16.3"
+  },
+  "license": "MIT"
+}
